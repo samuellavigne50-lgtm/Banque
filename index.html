@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ma banque en ligne</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login-screen" class="screen active">
+    <div class="login-box">
+        <h1>Banque en ligne pour vous</h1>
+        <p class="myu bank">Application fictive - Projet portfolio</p>
+
+        <input type="email" id="email" placeholder="Adresse email">
+        <input type="password" id="password" placeholder="Mot de passe">
+        <button onclick="login()">Se connecter</button>
+
+        <p id="login-error" class="error"></p>
+
+        <div class="demo-credentials">
+            <p><strong>Compte démo :</strong></p>
+            <p>bonjour2026@gmail.com</p>
+            <p>Mot de passe :2026</p>
+        </div>
+    </div>
+</div>
+
+<!-- APPLICATION -->
+<div id="app-screen" class="screen">
+
+    <div class="header">
+        <div>
+            <h2>Bienvenue</h2>
+            <p id="user-email"></p>
+        </div>
+        <button class="logout" onclick="logout()">Déconnexion</button>
+    </div>
+
+    <div class="accounts">
+
+        <div class="card main-card">
+            <p>N° **** 1749</p>
+            <h3>Compte Courant</h3>
+            <h1>12 450,00 €</h1>
+            <p class="blocked">⚠ Compte temporairement bloqué (démo)</p>
+        </div>
+
+        <div class="card">
+            <p>N° **** 8832</p>
+            <h3>Livret Épargne</h3>
+            <h1>8 920,00 €</h1>
+        </div>
+
+        <div class="card">
+            <p>Carte Visa</p>
+            <h3>Carte Bancaire</h3>
+            <h1>- 320,50 €</h1>
+        </div>
+
+    </div>
+
+    <div class="transactions">
+        <h3>Transactions récentes</h3>
+        <ul>
+            <li>- 45,00 € | Supermarché</li>
+            <li>+ 120,00 € | Virement reçu</li>
+            <li>- 60,00 € | Paiement en ligne</li>
+            <li>- 15,99 € | Abonnement</li>
+        </ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
